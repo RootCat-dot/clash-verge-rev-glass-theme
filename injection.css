@@ -3,13 +3,15 @@
 
 --cv-wallpaper: url("https://raw.githubusercontent.com/RootCat-dot/clash-verge-rev-glass-theme/main/assets/wallpaper.jpg");
 
---cv-scrim: rgba(6, 8, 14, 0.58);
+--cv-wp-filter: none;
 
 --cv-scrim: rgba(6, 8, 14, 0.50);
 
-  --cv-panel: transparent;
---cv-scrim: rgba(6, 8, 14, 0.28);
---cv-wp-filter: none;
+--cv-panel: transparent;
+
+--cv-border: rgba(255, 255, 255, 0.37);
+
+--cv-border-soft: rgba(255, 255, 255, 0.13);
   --cv-gap: 5px;
   --cv-radius: 16px;
   --cv-row-pad: 12px;
