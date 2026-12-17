@@ -16,7 +16,7 @@
 4. 保存 CSS 编辑器，再保存主题设置。
 5. 如果界面没有立即刷新，重启 Clash Verge Rev。
 
-背景图默认通过 GitHub Raw 在线加载 `assets/wallpaper.jpg`，需要能访问 GitHub Raw。
+背景图默认通过 jsDelivr CDN 在线加载 `assets/wallpaper.jpg`，无需代理或本地文件，复制 CSS 即可使用。
 
 ## 更换背景图
 
